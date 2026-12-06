@@ -35,7 +35,7 @@ const mailto = `mailto:${site.supportEmail}`;
   title="Privacy Policy"
   description="How EZ Order Printer — PDF Invoice handles merchant, store and buyer information."
   lead="How EZ Order Printer — PDF Invoice handles merchant, store and buyer information."
-  lastUpdated="22 August 2026"
+  lastUpdated="5 December 2026"
 >
   <nav
     aria-labelledby="toc-heading"
@@ -132,6 +132,12 @@ const mailto = `mailto:${site.supportEmail}`;
     publish. We also write a short-lived delivery log entry — store, order identifier, document type and
     trigger — used solely to stop a retried webhook from sending the same invoice twice. Those entries
     delete themselves automatically 24 hours after they are written.
+  </p>
+  <p>
+    So you can see what the App emailed, we also keep an email history: the order identifier and order
+    number, document type, trigger, result (sent, failed or skipped, with the reason) and the type of
+    recipient (customer, store, CC or BCC). It does not contain email addresses, names or message content.
+    Sent and failed entries delete themselves automatically after 90 days, skipped entries after 7 days.
   </p>
 
   <h3>Storefront download requests</h3>
@@ -237,6 +243,10 @@ const mailto = `mailto:${site.supportEmail}`;
         </tr>
         <tr><td>Order, customer and product records</td><td>Not stored — read from Shopify at render time</td></tr>
         <tr><td>Email send log (deduplication)</td><td>Deletes itself 24 hours after the send</td></tr>
+        <tr>
+          <td>Email history (no addresses or message content)</td>
+          <td>Sent and failed entries delete themselves after 90 days; skipped entries after 7 days</td>
+        </tr>
         <tr>
           <td>Uploaded template assets</td>
           <td>Until you delete them in the App, or until you ask us to remove them</td>
