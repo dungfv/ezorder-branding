@@ -29,16 +29,13 @@
   ],
   "comparison": [
     {
-      "group": "Documents & templates",
+      "group": "Document types",
       "rows": [
         { "feature": "Invoice / receipt", "values": ["yes"] },
         { "feature": "Packing slip", "values": ["yes"] },
         { "feature": "Return slip", "values": ["yes"] },
         { "feature": "Refund / credit note", "values": ["yes"] },
-        { "feature": "Draft order (quote)", "values": ["yes"] },
-        { "feature": "Ready-made templates", "values": ["14"] },
-        { "feature": "Logo, colours, fonts and company details", "values": ["yes"] },
-        { "feature": "Tax, registration and bank details blocks", "values": ["yes"] }
+        { "feature": "Draft order (quote)", "values": ["yes"] }
       ]
     },
     {
@@ -60,18 +57,26 @@
       ]
     },
     {
+      "group": "Templates & branding",
+      "rows": [
+        { "feature": "Ready-made templates", "values": ["14"] },
+        { "feature": "Logo, colours, fonts and company details", "values": ["yes"] },
+        { "feature": "Tax, registration and bank details blocks", "values": ["yes"] }
+      ]
+    },
+    {
       "group": "Global selling",
       "rows": [
         { "feature": "Document languages", "values": ["29"] },
         { "feature": "Multi-currency (presentment currency)", "values": ["yes"] },
-        { "feature": "Right-to-left layouts (Arabic, Hebrew)", "values": ["yes"] }
+        { "feature": "Edit document wording in every language", "values": ["yes"] }
       ]
     },
     {
       "group": "Customers & support",
       "rows": [
         { "feature": "Invoice download button on the online store", "values": ["yes"] },
-        { "feature": "Email support", "values": ["yes"] },
+        { "feature": "Chat and email support", "values": ["yes"] },
         { "feature": "Custom template built for you", "values": ["On request"] }
       ]
     }

@@ -76,7 +76,7 @@ The title follows the order's current status, so if you print the invoice again 
 
 ### 2. Check the Japanese wording
 
-In **Settings > Translation**, select **Japanese (ja)**. The titles 請求書 and 領収書 and the button labels 請求書をダウンロード and 領収書をダウンロード are filled in already. Change any of them if your business uses different wording, for example 納品書兼請求書.
+On the **Translation** page (app menu in the Shopify admin sidebar), select **Japanese (ja)**. The titles 請求書 and 領収書 and the button labels 請求書をダウンロード and 領収書をダウンロード are filled in already. Change any of them if your business uses different wording, for example 納品書兼請求書.
 
 ### 3. Print names the Japanese way
 
