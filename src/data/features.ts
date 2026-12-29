@@ -27,7 +27,7 @@ export const features: Feature[] = [
   {
     icon: 'printer',
     title: 'Print & download PDF',
-    body: 'Render any document from live order data, print it, or save it as a PDF. Select up to 100 orders and get one file in a single job.',
+    body: 'Render any document from live order data, print it, or save it as a PDF. Need a one-off fix? Quick edit any text first. Select up to 100 orders and get one file in a single job.',
   },
   {
     icon: 'mail',

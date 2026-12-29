@@ -44,6 +44,7 @@
         { "feature": "Print from the order page in Shopify admin", "values": ["yes"] },
         { "feature": "Download as PDF", "values": ["yes"] },
         { "feature": "Bulk print & download from the orders list", "values": ["yes"] },
+        { "feature": "Quick edit any text before you print or download", "values": ["yes"] },
         { "feature": "Print from Shopify POS", "values": ["yes"] }
       ]
     },
