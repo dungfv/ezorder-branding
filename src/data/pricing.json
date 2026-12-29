@@ -35,7 +35,8 @@
         { "feature": "Packing slip", "values": ["yes"] },
         { "feature": "Return slip", "values": ["yes"] },
         { "feature": "Refund / credit note", "values": ["yes"] },
-        { "feature": "Draft order (quote)", "values": ["yes"] }
+        { "feature": "Draft order (quote)", "values": ["yes"] },
+        { "feature": "Your own invoice and credit note numbers", "values": ["yes"] }
       ]
     },
     {

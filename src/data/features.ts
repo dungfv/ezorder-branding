@@ -22,7 +22,7 @@ export const features: Feature[] = [
   {
     icon: 'files',
     title: 'Every document an order needs',
-    body: 'Invoices and receipts, packing slips, return slips, refunds and credit notes, and draft-order quotes — all from one branded template set.',
+    body: 'Invoices and receipts, packing slips, return slips, refunds and credit notes, and draft-order quotes — all from one branded template set. Give invoices and credit notes your own number series when your accountant needs one.',
   },
   {
     icon: 'printer',

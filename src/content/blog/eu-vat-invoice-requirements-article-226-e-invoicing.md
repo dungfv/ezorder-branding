@@ -76,7 +76,7 @@ Most of the checklist comes down to your template:
 - Add a **"Reverse charge"** note on qualifying B2B cross-border sales.
 - Issue a **credit note** for every refund, referencing the original invoice.
 
-EZ Order Printer templates include blocks for your tax number, registration number and bank details, per-rate tax lines, customer company details, and dedicated refund / credit note documents — and every label can be rewritten to match local wording such as "Rechnung" or "Facture".
+EZ Order Printer templates include blocks for your tax number, registration number and bank details, per-rate tax lines, customer company details, and dedicated refund / credit note documents — and every label can be rewritten to match local wording such as "Rechnung" or "Facture". When your accountant needs a number series of its own, you can give invoices and credit notes your own numbers from the orders list.
 
 ## From PDF to e-invoicing: what's changing
 
